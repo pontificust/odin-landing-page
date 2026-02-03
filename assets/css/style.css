@@ -484,9 +484,100 @@ html {
 
 :root {
     --dark-background-color: #1F2937;
-    --hero-title-color: #f9faf8;
-    --her-desc-color: #e5e7eb;
+    --hero-caption-color: #f9faf8;
+    --hero-desc-color: #e5e7eb;
     --button-background-color: #3882f6;
     --quote-text-color: #1f2937;
 }
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Header styles start */
+
+.header {
+    display: flex;
+    flex-direction: column;
+    width:100%;
+    background-color: var(--dark-background-color);
+    align-items: center;
+}
+
+.header__links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    margin-bottom: 100px;
+}
+
+.header__logo {
+    color: var(--hero-caption-color);
+    font-size: 2.4rem;
+    font-weight: 900;
+}
+
+.header__menu-links {
+    display: flex;
+    gap: 20px;
+}
+
+.header__link,
+.hero__desc {
+    color: var(--hero-desc-color);
+    font-size: 1.8rem;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 100px;
+}
+
+.hero__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.hero__caption {
+    color: var(--hero-caption-color);
+    font-size: 4.8rem;
+    font-weight: 900;
+    max-width: 350px;
+}
+
+.hero__desc {
+    max-width: 450px;
+}
+
+.hero__button {
+    background-color: var(--button-background-color);
+    color: var(--hero-caption-color);
+    font-weight: 700;
+    font-size: 1.8rem;
+    padding: 8px 30px;
+    border-radius: 10px;
+    max-width: 130px;
+}
+
+.hero__picture {
+    max-width: 600px;
+}
+
+/* Header styles end */
+
 

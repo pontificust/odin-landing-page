@@ -9,42 +9,56 @@
 </head>
 <body>
     <header class="header">
-        <a href="" class="header__logo">
-            Header Logo
-        </a>
-        <menu class="header__menu">
-            <ul class="header__menu-links">
-                <li class="header__menu-link">
-                    header link one
-                </li>
-                <li class="header__menu-link">
-                    header link two
-                </li>
-                <li class="header__menu-link">
-                    header link three
-                </li>
-            </ul>
-        </menu>
+        <div class="header__links-container">
+            <section class="header__links">
+                <a href="" class="header__logo">
+                    Header Logo
+                </a>
+                <menu class="header__menu">
+                    <ul class="header__menu-links">
+                        <li class="header__menu-link">
+                            <a href="" class="header__link">
+                                header link one
+                            </a>
+                        </li>
+                        <li class="header__menu-link">
+                            <a href="" class="header__link">
+                                header link two
+                            </a>
+                        </li>
+                        <li class="header__menu-link">
+                            <a href="" class="header__link">
+                                header link three
+                            </a>
+                        </li>
+                    </ul>
+                </menu>
+            </section>
+            <section class="hero">
+                <div class="hero__content">
+                    <h1 class="hero__caption">
+                        This website is awesome
+                    </h1>
+                    <p class="hero__desc">
+                        This website has some subtext that goes here under the
+                         main title. It's smaller font and the color is lower
+                         contrast.
+                    </p>
+                    <button class="hero__button">
+                        Sign up
+                    </button>
+                </div>
+                <div class="hero__picture-wrapping">
+                    <img src="assets/img/mountains.png"
+                     alt="A picture of mountains"
+                     width="600"
+                     height="245"
+                    class="hero__picture">
+                </div>
+            </section>
+        </div>
     </header>
     <main class="main">
-        <section class="hero">
-            <div class="hero__content">
-                <h1 class="hero__caption">
-                    This website is awesome
-                </h1>
-                <p class="hero__desc">
-                    This website has some subtext that goes here under the
-                     main title. It's smaller font and the color is lower
-                     contrast.
-                </p>
-                <button class="hero__button">
-                    Sign up
-                </button>
-            </div>
-            <div class="hero__picture-wrapping">
-                <img src="" alt="" class="hero__picture">
-            </div>
-        </section>
         <section class="about">
             <h2 class="about__title">
                 Some random information
