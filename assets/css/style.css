@@ -580,4 +580,42 @@ body {
 
 /* Header styles end */
 
+/* About styles starts */
+
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 60px;
+    padding: 60px; 
+    font-size: 1.8rem;
+    color: var(--quote-text-color);
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.about__title {
+   font-size: 3.6rem;
+   color: var(--quote-text-color);
+   font-weight: 900; 
+}
+
+.about__cards {
+    display: flex;
+    gap: 40px;
+}
+
+.about__card {
+    max-width: 200px;
+}
+
+.about__card-img {
+    width: 100%;
+    outline: #3882f6 8px solid;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+
+/* About styles end */
+
 
