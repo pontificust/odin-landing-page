@@ -618,4 +618,33 @@ body {
 
 /* About styles end */
 
+/* Quotation styles start */
+
+.quotation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px;
+    background-color: var(--hero-desc-color);
+}
+
+.quotation__text {
+    width: 65%;
+    font-size: 3.6rem;
+    color: var(--quote-text-color);
+    font-style: italic;
+    font-weight: 300;
+}
+
+.quotation__author {
+    width: 65%;
+    text-align: end;
+    font-size: 2.4rem;
+    color: var(--dark-background-color);
+    font-weight: 800;
+}
+
+/* Quotation styles end */
+
+
 
