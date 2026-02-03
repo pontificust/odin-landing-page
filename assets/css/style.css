@@ -699,7 +699,12 @@ body {
 /* Footer styles start */
 
 .footer {
+    width: 100%;
+    padding: 50px;
     background-color: var(--dark-background-color);
+    color: var(--hero-desc-color);
+    font-size: 1.8rem;
+    text-align: center;
 }
 
 /* Footer styles end */
